@@ -78,14 +78,11 @@
                 <aside class="about-aside">
                     <h3>Currently</h3>
                     <p>
-                        Building the <a href="https://leecountyincidentmap.com/" target="_blank"
-                            rel="noopener noreferrer">Lee County Incident Map</a>
-                        as my Senior Design project: one of only three student-initiated projects accepted for the
-                        2026 program.
+                        Building a multithreaded load balancer in C++ with rate limiting, health checks, and
+                        round-robin and least-connections scheduling.
                     </p>
                     <p>
-                        I design the system architecture, implement clustering (DBSCAN), build a spatiotemporal
-                        animation of geospatial algorithms, and integrate the results into an interactive map.
+                        Graduating with my B.S. in Computer Science.
                     </p>
                 </aside>
             </div>
@@ -167,11 +164,17 @@
                         <h3>Load Balancer in C++</h3>
                         <span class="status">In progress</span>
                     </div>
-                    <p>
-                        A server and load balancer built from scratch in C++. It currently supports least-connections 
-                        round robin distribution with limited capabilities, and is being extended to cover the full 
-                        set of least-connections and round robin features.
-                    </p>
+                    <ul class="panel-bullets">
+                        <li>Built a load balancer and backend HTTP servers in C++23 on POSIX TCP/IP with round-robin
+                            and least-connections scheduling.</li>
+                        <li>Handled concurrent client connections with a thread pool, a thread-safe task queue, and
+                            background workers.</li>
+                        <li>Hardened the service against abusive traffic with per-IP token-bucket rate limiting backed
+                            by an LRU-evicted IP store.</li>
+                        <li>Added health checks with backoff that mark failing servers degraded and reroute traffic to
+                            healthy instances.</li>
+                        <li>Automated GoogleTest unit tests in a GitHub Actions CI pipeline.</li>
+                    </ul>
                     <ul class="tags">
                         <li>C++</li>
                         <li>Networking</li>
@@ -193,6 +196,10 @@
                         An interactive web map that visualizes public incident data from the Lee County Sheriff's
                         Office. Incidents appear after a 48-hour delay per public records policy, letting residents
                         explore local activity by location and incident type.
+                    </p>
+                    <p>
+                        Our team presented the project for UCF Senior Design and was selected to showcase it at the
+                        UCF Senior Design Showcase.
                     </p>
                     <ul class="tags">
                         <li>JavaScript</li>

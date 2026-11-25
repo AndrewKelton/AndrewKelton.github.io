@@ -249,6 +249,7 @@ h1, h2, h3 { line-height: 1.2; }
   border-radius: 0 12px 12px 12px;
   padding: 28px 30px;
 }
+.panel-bullets { color: var(--text-muted); padding-left: 20px; }
 .folder-panel[hidden] { display: none; }
 .folder-panel { animation: flip-in 0.3s ease-out; }
 @keyframes flip-in {
