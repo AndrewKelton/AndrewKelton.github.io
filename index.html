@@ -38,7 +38,8 @@
             <h1>Andrew Kelton</h1>
             <p class="lede">
                 Senior at UCF building systems, machine learning, and high-performance software, from parallel
-                C++ classifiers to multi-agent AI tools and geospatial web apps.
+                C++ classifiers to multi-agent AI tools and geospatial web apps. My senior design project won
+                <a href="#projects">Best Computer Science Project</a> at UCF's Fall 2026 Showcase.
             </p>
             <div class="pills">
                 <a class="pill primary" href="#projects">View projects</a>
@@ -70,6 +71,14 @@
                         system that lets non-technical teammates query manufacturing data and generate reports.
                     </p>
                     <p>
+                        This fall I pitched and led my senior design project, the
+                        <a href="https://leecountyincidentmap.com/" target="_blank" rel="noopener noreferrer">Interactive
+                        Sheriff Activity Map of Lee County</a>, without an outside sponsor. Our team built a distributed
+                        data collection pipeline to collect historical incident data from an API that returns only the 
+                        latest 1,000 records, and the project won Best Computer Science Project at UCF's Fall 2026 Senior 
+                        Design Showcase.
+                    </p>
+                    <p>
                         Outside of engineering I'm passionate about strength training and personal development. The
                         discipline I bring to the gym carries over into my work: consistent, methodical, and focused on
                         continuous improvement. I hope you enjoy my site :)
@@ -83,6 +92,9 @@
                     </p>
                     <p>
                         Graduating with my B.S. in Computer Science.
+                    </p>
+                    <p>
+                        Joining FAST Enterprises as an Implementation Consultant in February 2027.
                     </p>
                 </aside>
             </div>
@@ -144,7 +156,7 @@
                 <button class="folder" role="tab" id="tab-lcim" aria-controls="panel-lcim" aria-selected="false"
                     tabindex="-1">
                     <span class="folder-name">Lee County Incident Map</span>
-                    <span class="folder-date">May 2026 – Present</span>
+                    <span class="folder-date">May 2026 – November 2026</span>
                 </button>
                 <button class="folder" role="tab" id="tab-tfidf" aria-controls="panel-tfidf" aria-selected="false"
                     tabindex="-1">
@@ -189,8 +201,9 @@
 
                 <article class="folder-panel" role="tabpanel" id="panel-lcim" aria-labelledby="tab-lcim" hidden>
                     <div class="panel-head">
-                        <h3>Lee County Incident Map</h3>
-                        <span class="status">In progress</span>
+                        <h3>Interactive Sheriff Activity Map of Lee County</h3>
+                        <span class="status done">Completed</span>
+                        <span class="status award">Best CS Project · UCF 2026</span>
                     </div>
                     <p>
                         An interactive web map that visualizes public incident data from the Lee County Sheriff's
@@ -198,16 +211,24 @@
                         explore local activity by location and incident type.
                     </p>
                     <p>
-                        Our team presented the project for UCF Senior Design and was selected to showcase it at the
-                        UCF Senior Design Showcase.
+                        The Sheriff's API returns only the 1,000 most recent incidents and has no pagination, but it
+                        does allow searching by street address. To build a historical dataset, we created distributed
+                        workers that query the API street by street across Lee County and collect the results over time.
+                        In total we collection around 10 years worth of incidents.
+                    </p>
+                    <p>
+                        I pitched the project for UCF Senior Design without an outside sponsor, and our team went on to
+                        win <strong>Best Computer Science Project</strong> at UCF's Fall 2026 Senior Design Showcase.
                     </p>
                     <ul class="tags">
-                        <li>JavaScript</li>
+                        <li>Distributed Data Collection Pipeline</li>
+                        <li>Statistical Analysis</li>
+                        <li>Geolocation filtering</li>
+                        <li>Award Winning</li>
                         <li>Python</li>
                         <li>Flask</li>
+                        <li>JavaScript</li>
                         <li>Leaflet.js</li>
-                        <li>Geolocation filtering</li>
-                        <li>DBSCAN</li>
                     </ul>
                     <div class="panel-links">
                         <a class="pill primary" href="https://leecountyincidentmap.com/" target="_blank"
